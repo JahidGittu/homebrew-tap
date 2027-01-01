@@ -5,13 +5,13 @@
 class Gitmultiverse < Formula
   desc "Multi-account Git identity manager CLI"
   homepage "https://github.com/JahidGittu/Git-Multiverse"
-  version "3.0.9"
+  version "3.0.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.9/GitMultiverse-macOS-amd64-3.0.9.tar.gz"
-      sha256 "62f6e186e190fecde4d90dac76590f9e0431cfed3f2a6d2bb4f4c2474a0c0341"
+      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.10/GitMultiverse-macOS-amd64-3.0.10.tar.gz"
+      sha256 "40ab283b968dc7dee6ed09505b50d3acfc02b473485cf7372a2f69dbeaa9db83"
 
       define_method(:install) do
         bin.install "gitm"
@@ -20,8 +20,8 @@ class Gitmultiverse < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.9/GitMultiverse-macOS-arm64-3.0.9.tar.gz"
-      sha256 "955469d83960a609bc4d2b51f16223d540cf1761df157340ee8da0ae7be99f6e"
+      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.10/GitMultiverse-macOS-arm64-3.0.10.tar.gz"
+      sha256 "c289ecde1f09031b5edf0fbe1c95694b8b8bcfe18bbd932bf884683bb995f4e7"
 
       define_method(:install) do
         bin.install "gitm"
@@ -33,8 +33,8 @@ class Gitmultiverse < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.9/GitMultiverse-Linux-amd64-3.0.9.tar.gz"
-      sha256 "1bab913bc585cd264f43e8bc952f74c5d28269cfa36b4cbdb7daa9b6a37e5f11"
+      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.10/GitMultiverse-Linux-amd64-3.0.10.tar.gz"
+      sha256 "5deeb9f7a82aed2afdd3799182c98cd03601960dd165a4e7eedc6d6039f1ba87"
       define_method(:install) do
         bin.install "gitm"
         bin.install "gitmultiverse-server"
@@ -42,8 +42,8 @@ class Gitmultiverse < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.9/GitMultiverse-Linux-arm64-3.0.9.tar.gz"
-      sha256 "a62a613f2db4fe2cfa76233f1f7167cb6fc183cd3d05b3f5a2001f4b6c6c48b7"
+      url "https://github.com/JahidGittu/Git-Multiverse/releases/download/v3.0.10/GitMultiverse-Linux-arm64-3.0.10.tar.gz"
+      sha256 "edcdd6ea49de0d12223bd8e93b06791e09c367fe09f9291702a9ce143a1260da"
       define_method(:install) do
         bin.install "gitm"
         bin.install "gitmultiverse-server"
